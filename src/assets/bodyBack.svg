@@ -1,0 +1,38 @@
+<svg width="300" height="700" viewBox="0 0 390 844" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- UPPER BACK -->
+  <path id="upper-back"
+    d="M145 172L171 153H196H234L252 172L261 199V233L234 252H184L145 243L140 202L145 172Z"
+    fill="#e5e7eb" stroke="#94a3b8"/>
+
+  <!-- LOWER BACK -->
+  <path id="lower-back"
+    d="M184 361L143 351L154 322V291L143 252L201 262H234L258 252L246 307L258 339L234 361H184Z"
+    fill="#e5e7eb" stroke="#94a3b8"/>
+
+  <!-- HEAD (BACK) -->
+  <path id="head"
+    d="M166 65L159 102L177 132H224L237 116V95L231 65L217 51L187 43L166 65Z"
+    fill="#e5e7eb" stroke="#94a3b8"/>
+
+  <!-- LEFT ARM -->
+  <path id="left-arm"
+    d="M109 181L137 170L144 175L137 193L131 225L115 230L101 217L109 181Z"
+    fill="#e5e7eb" stroke="#94a3b8"/>
+
+  <!-- RIGHT ARM -->
+  <path id="right-arm"
+    d="M279 177L256 170L263 192L269 215L279 222L295 215V192L279 177Z"
+    fill="#e5e7eb" stroke="#94a3b8"/>
+
+  <!-- LEFT LEG -->
+  <path id="left-leg"
+    d="M119 248L135 241L141 264L125 301L119 316L106 357L95 405V427L100 448L95 474L79 489L52 474V454L44 448L52 427L64 415L73 397L79 357L84 316L95 293L106 235L119 248Z"
+    fill="#e5e7eb" stroke="#94a3b8"/>
+
+  <!-- RIGHT LEG -->
+  <path id="right-leg"
+    d="M282 231L266 220L261 251L275 292L282 328L294 364L307 398V420V469L321 478H336L347 469V443L357 435L336 409L327 364L321 323L307 283L294 220L282 231Z"
+    fill="#e5e7eb" stroke="#94a3b8"/>
+
+</svg>

@@ -1,0 +1,4 @@
+@import "tailwindcss";
+.font-urdu {
+  font-family: "Noto Kufi Arabic", sans-serif;
+}

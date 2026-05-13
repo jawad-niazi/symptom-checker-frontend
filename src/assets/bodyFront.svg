@@ -1,0 +1,19 @@
+const BodyFront = ({ onClick, getBodyStyles, className }) => (
+  <svg viewBox="0 0 280 520" className={className} onClick={onClick}>
+    <style>{`
+      .region { cursor: pointer; fill: transparent; stroke: transparent; transition: 0.2s; }
+      .region:hover { fill: rgba(59, 130, 246, 0.2); stroke: #3b82f6; stroke-width: 1; }
+      .active-part { fill: rgba(59, 130, 246, 0.4) !important; stroke: #2563eb !important; stroke-width: 2 !important; }
+    `}</style>
+    {/* Pass the ID to getBodyStyles to determine if this part should be highlighted */}
+    <ellipse id="head" className={getBodyStyles("head")} cx="140" cy="46" rx="36" ry="42" />
+    <ellipse id="left-shoulder" className={getBodyStyles("left-shoulder")} cx="70" cy="122" rx="28" ry="22" />
+    <ellipse id="right-shoulder" className={getBodyStyles("right-shoulder")} cx="210" cy="122" rx="28" ry="22" />
+    <rect id="chest" className={getBodyStyles("chest")} x="90" y="136" width="100" height="68" rx="8" />
+    <rect id="left-arm" className={getBodyStyles("left-arm")} x="26" y="134" width="48" height="130" rx="14" />
+    <rect id="right-arm" className={getBodyStyles("right-arm")} x="206" y="134" width="48" height="130" rx="14" />
+    <rect id="abdomen" className={getBodyStyles("abdomen")} x="92" y="206" width="96" height="68" rx="8" />
+    <rect id="left-leg" className={getBodyStyles("left-leg")} x="90" y="310" width="44" height="175" rx="12" />
+    <rect id="right-leg" className={getBodyStyles("right-leg")} x="146" y="310" width="44" height="175" rx="12" />
+  </svg>
+);
